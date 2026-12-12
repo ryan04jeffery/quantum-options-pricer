@@ -12,8 +12,8 @@ full screen.
 
 ## Background
 
-This was a research project at the Western Quantum Club. I led a three-person team, and we
-presented it at the Canadian Tech Summit.
+This was a research project at the Western Quantum Club. I led a three-person team with Jaydon
+and Matthew, and we presented it at the Canadian Tech Summit.
 
 ![Our booth at the Canadian Tech Summit](docs/summit.jpg)
 
