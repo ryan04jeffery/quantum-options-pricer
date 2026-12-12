@@ -1,0 +1,5 @@
+numpy
+scipy
+matplotlib
+qiskit==1.2.4
+qiskit-algorithms>=0.3,<0.4
